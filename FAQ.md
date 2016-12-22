@@ -4,3 +4,6 @@ Both of you should submit identical copy of your solution to FEN.
 
 ## Python NLTK module ##
 Since NLTK requires language corpuses to be downloaded separately, you are **not allowed** to use it.
+
+## Can I use Python 3.x.x ##
+No. Any submission using Python 3.x.x will receive 0 marks.
