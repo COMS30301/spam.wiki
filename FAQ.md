@@ -7,3 +7,6 @@ Since NLTK requires language corpuses to be downloaded separately, you are **not
 
 ## Can I use Python 3.x.x ##
 No. Any submission using Python 3.x.x will receive 0 marks.
+
+## Can I use other than `0.17` version of `scikit-learn` ##
+No. Any submission using other version will receive 0 marks.
